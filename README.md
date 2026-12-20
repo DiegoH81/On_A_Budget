@@ -13,7 +13,7 @@
 
 ---
 
-## Sistema de gestion de economia familiar - On a Budget
+## Sistema de gestión de economia familiar - On a Budget
 
 El proyecto tiene como propósito principal el diseño de la aplicación web “On a Budget”, una herramienta sencilla e intuitiva que permitirá a los miembros de la familia visualizar, gestionar e interactuar con sus finanzas de manera efectiva, facilitando el control de sus gastos e ingresos diarios.
 
